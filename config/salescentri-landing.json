@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "apex": "techmaster60.com",
+  "displayName": "TechMaster60",
+  "tagline": "Marketing and business services",
+  "websiteUrl": "https://techmaster60.com/",
+  "privacyUrl": "https://techmaster60.com/privacy-policy",
+  "logoUrl": "https://techmaster60.com/favicon.png",
+  "faviconUrl": "https://techmaster60.com/favicon.png",
+  "theme": {
+    "ink": "#0f172a",
+    "brand": "#2563eb",
+    "sky": "#f1f5f9",
+    "text": "#334155",
+    "muted": "#64748b",
+    "line": "#e2e8f0",
+    "gradient": "linear-gradient(135deg,#1e293b,#2563eb)",
+    "pageBackground": "linear-gradient(180deg,#f8fafc,#ffffff 80%)"
+  },
+  "updatedAt": "2026-12-18T00:00:00Z"
+}
